@@ -1,0 +1,2 @@
+# SentinelShield-Advanced-Intrusion-Detection-Web-Protection-System
+SentinelShield is a security-focused project designed to protect web applications against common cyberattacks such as SQL injection, Cross-Site Scripting (XSS), and brute force login attempts. It integrates intrusion detection, prevention, and monitoring workflows into a unified defense system, making it a practical SOC-style showcase.
